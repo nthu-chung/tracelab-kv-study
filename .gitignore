@@ -1,0 +1,29 @@
+# Datasets (large raw & processed traces)
+data/raw/
+data/processed/
+*.jsonl
+*.jsonl.gz
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Private outreach / personal drafts
+docs/*outreach*.md
+
+# OS / Editor artifacts
+.DS_Store
+.vscode/
+.idea/
+.matplotlib/
